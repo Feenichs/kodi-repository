@@ -37,7 +37,7 @@ ADDONS = [
     {
         "id": "plugin.audio.spotify.tv",
         "git": os.path.join(PROJECTS, "spotify_kodi", "repo"),
-        "ref": "v2.1.0",
+        "ref": "v2.1.1",
         "exclude": [".scripts"],
     },
     {
