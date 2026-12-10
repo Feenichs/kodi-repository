@@ -49,7 +49,7 @@ ADDONS = [
     {
         "id": "plugin.video.mediathekview.tv",
         "git": os.path.join(PROJECTS, "mediathekview_kodi", "repo"),
-        "ref": "v2.0.0",
+        "ref": "v2.0.1",
         "include": [
             "addon.py", "addon.xml", "contextMenu.py", "LICENSE.txt", "mvupdate", "mvupdate3",
             "README.md", "resources", "script.py", "service.py",
